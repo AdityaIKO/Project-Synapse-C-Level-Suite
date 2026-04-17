@@ -1,0 +1,4 @@
+Ticket_ID,Customer,Priority,Message
+#4401,BetaCorp,HIGH,The legacy login portal is timing out. We cannot access the platform.
+#4402,DeltaInc,HIGH,Login portal crashed again. Third time this week. Considering canceling.
+#4403,EchoLLC,CRITICAL,Entire system locked out. Legacy auth server down.
