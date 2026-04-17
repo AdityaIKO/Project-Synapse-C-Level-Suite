@@ -1,3 +1,5 @@
+
+
 # 🧠 Project Synapse: Enterprise AI Operations Platform
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
@@ -8,6 +10,10 @@
 **Synapse** is a multi-tenant, AI-powered Executive Dashboard that autonomously cross-references live engineering velocity, customer support logs, and corporate strategy to identify structural alignment risks before they become critical failures. 
 
 ### 🚀 1-Minute Walkthrough
+
+
+https://github.com/user-attachments/assets/00d000d6-7641-4609-9541-d110fe9374d8
+
 
 ---
 
@@ -28,7 +34,7 @@
 graph TD
     A[CEO / User] -->|Defines Objective| B(Streamlit Multi-Role Dashboard)
     
-    subgraph Data Vault
+    subgraph Data Vault    
     C[Strategy & Sales .txt] -.->|Read| B
     D[Support Logs .csv] -.->|Read| B
     end
